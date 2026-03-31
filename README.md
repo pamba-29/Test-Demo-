@@ -89,8 +89,6 @@ This template is free to use for personal and commercial projects.
 
 ## Contributing
 
-Feel free to submit issues and enhancement requests!  
+Feel free to submit issues and enhancement requests! 
 
-
-
-30-03-2026 17.11
+# This is a demo twoo
